@@ -1,6 +1,6 @@
 # **Database Schema**
 
-![db diagram](image.png)
+![db diagram](example_project_planning_docs/image.png)
 
 ## `users`
 
