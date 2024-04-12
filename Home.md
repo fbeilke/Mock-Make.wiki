@@ -9,7 +9,7 @@
 - Frontend Routes
 - Redux State
 
-## This project is worked on by:
+## This project has been created by:
 
 Teagan Stutsman
 https://github.com/TStutsman
