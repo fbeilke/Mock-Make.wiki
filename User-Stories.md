@@ -82,7 +82,7 @@
     - Can view details of all my past and open orders.
     - Can cancel open orders if necessary before they are processed.
 
-## Wish List:
+## Wish List
 
 - **As a logged-in user**, I want to add items to my wish list, view this list, and remove items when desired.
 
