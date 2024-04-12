@@ -11,11 +11,11 @@
 
 ## This project has been created by:
 
-Teagan Stutsman
+Teagan Stutsman  
 https://github.com/TStutsman
 
-Nur Unlu
+Nur Unlu  
 https://github.com/NurCodeWiz
 
-Finn Beilke
+Finn Beilke  
 https://github.com/fbeilke
