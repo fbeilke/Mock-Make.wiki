@@ -1,6 +1,6 @@
-## Welcome to the Mock-Make wiki!
+# Welcome to the Mock-Make wiki!
 
-# Here we have more details about this project including:
+## Here we have more details about this project including:
 
 - Features List
 - Database Schema
@@ -9,7 +9,7 @@
 - Frontend Routes
 - Redux State
 
-# This project is worked on by:
+## This project is worked on by:
 
 Teagan Stutsman
 https://github.com/TStutsman
