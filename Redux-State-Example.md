@@ -17,12 +17,6 @@
             }
          },
          orders: [1]
-         user_cart_products: {
-            1: {
-               product_id: 1
-               quantity: 1
-            }
-         }
       },
       allUsers: [1],
    },
@@ -100,6 +94,12 @@
          last_name: "Doe"
          vendor_name: null
          email: "demo@aa.io",
+      },
+      cart: {
+            1: {
+               product_id: 1
+               quantity: 1
+            }
       }
    },
 }
