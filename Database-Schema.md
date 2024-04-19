@@ -1,6 +1,6 @@
 # **Database Schema**
 
-![db diagram](https://github.com/fbeilke/Mock-Make/blob/main/example_project_planning_docs/image.png)
+![db diagram](https://github.com/fbeilke/Mock-Make/blob/main/project_planning_docs/image.png)
 
 ## `users`
 
